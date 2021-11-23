@@ -1,6 +1,18 @@
-- Introduction: Team Members, Project scope and purpose
+- **Introduction**: 
 
-**Analysis:**
+_Team Members:_
+
+Aleksi Olivier
+
+Jamal Ali
+
+Javan Pierre
+
+Jardel Davis
+
+ Insert project scope and purpose
+
+- ** Analysis:**
 
 `Use Case 1: View Missing Submissions
     Actor: Lecturer
