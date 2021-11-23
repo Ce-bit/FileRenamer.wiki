@@ -17,6 +17,7 @@ Jardel Davis
 - **Analysis:**
 
 `Use Case 1: View Missing Submissions
+
     Actor: Lecturer
 
     Target: Students that did not hand in a submission
