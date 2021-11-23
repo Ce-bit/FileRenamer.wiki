@@ -1,6 +1,7 @@
 - Introduction: Team Members, Project scope and purpose
 
-Analysis:
+**Analysis:**
+
 `Use Case 1: View Missing Submissions
     Actor: Lecturer
 
