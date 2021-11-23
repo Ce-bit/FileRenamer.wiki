@@ -1,5 +1,35 @@
 - Introduction: Team Members, Project scope and purpose
-- Analysis: Major requirements and use cases, Target students
+
+Analysis:
+`Use Case 1: View Missing Submissions
+    Actor: Lecturer
+
+    Target: Students that did not hand in a submission
+
+    Major: Reading the CSV file
+    
+    Basic Flow: Lecturer manually creates a csv file containing the names and IDs of all students in the class. He places the csv file, along with existing student submission files, into the FileRenamer package. He then runs the app and the full names of students that did not submit an assignment are written to             MissingList.txt. The number of missing files is also printed to the screen.
+
+Use Case 2: Flag Invalid File Names
+
+    Actor: Lecturer
+
+    Target: Students that did not include their ID and name in the submission filename
+
+    Major Operations: Search CSV file for ID patterns and compare to submissions
+    
+    Basic Flow: Lecturer manually places student submission files and csv file into the FileRenamer package, and then runs the app. Any submission file that did not include a valid ID number surrounded by underscores in printed to the screen.
+
+Use Case 3: Upload feedback files
+
+    Actor: Lecturer
+
+    Target: Students that require feedback
+    
+    Major Operations: File renaming
+    
+    Basic Flow: Lecturer downloads submission files from myeLearning and adds feedback documentation. They then place the feedback pdf files into the FileRenamer package, along with a csv file containing the names and IDs of all students in the class. He then runs the app which renames the files according to a convention compatible with the myeLearning upload system.`
+
 - Design: Design patterns used, Conformance to SOLID, Class Diagram
 - Implementation: How to run, Setup requirements
 - Testing and Evaluation: Test Cases and Suites, Demo video link
