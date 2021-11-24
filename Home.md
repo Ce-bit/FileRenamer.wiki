@@ -9,7 +9,7 @@ The app produces a collection of renamed assignment files that would be accepted
 myElearning for upload. I.e. conforming to the convention - Name1 Name2_CCCCCC_assignsubmission_file_NNNNNN.pdf
 
 
-_Scope:_
+## - _Scope:_
 
 *Project Statement:*
 The project is aimed to ensure file names conform to the MyElearning standard for upload. The
