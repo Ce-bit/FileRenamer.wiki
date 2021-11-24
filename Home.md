@@ -10,7 +10,18 @@ Javan Pierre
 
 Jardel Davis
 
- Insert project scope and purpose
+
+The purpose of this project is to build a solution that accepts a csv (comma separated value) file and a collection of marked up assignment files
+named according to the convention - randomMyElearningCode1-
+randomMyElearningCode2_Name1_Name2_studentOriginalFilename_randomMyElearningCode3
+_randomMyElearningCode4.pdf. 
+
+The app produces a collection of renamed assignment files that would be accepted by
+myElearning for upload. I.e. conforming to the convention - Name1 Name2_CCCCCC_assignsubmission_file_NNNNNN.pdf
+
+_Scope:_
+
+scope goes here
 
 
 
