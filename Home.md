@@ -68,5 +68,24 @@ Use Case 3: Upload feedback files
 
 - Design: Design patterns used, Conformance to SOLID, 
 - **Class Diagram**: ![](https://imgur.com/0XFY6sB)
-- Implementation: How to run, Setup requirements
+
+***
+
+## - How to run:
+
+Setup is easy and quick. You will need:
+* PDF files to be renamed
+* CSV database
+
+1. Insert your pdf files + CSV into \src\main\java\com\school\renamer\filesToRename
+2. Run FileFixer.java
+
+All valid files that have been renamed have been sent to \src\main\java\com\school\renamer\filesToRename\renamedFiles
+
+Based on the CSV database, student names that were not found in any PDF's were written to MissingList.txt
+
+***
+
+
+
 - Testing and Evaluation: Test Cases and Suites, Demo video link
