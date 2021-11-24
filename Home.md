@@ -57,6 +57,7 @@ Use Case 3: Upload feedback files
     
     Basic Flow: Lecturer downloads submission files from myeLearning and adds feedback documentation. They then place the feedback pdf files into the FileRenamer package, along with a csv file containing the names and IDs of all students in the class. He then runs the app which renames the files according to a convention compatible with the myeLearning upload system.`
 
-- Design: Design patterns used, Conformance to SOLID, Class Diagram
+- Design: Design patterns used, Conformance to SOLID, 
+- **Class Diagram**: ![](https://imgur.com/0XFY6sB)
 - Implementation: How to run, Setup requirements
 - Testing and Evaluation: Test Cases and Suites, Demo video link
