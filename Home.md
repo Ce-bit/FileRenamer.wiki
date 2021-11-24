@@ -11,7 +11,40 @@ myElearning for upload. I.e. conforming to the convention - Name1 Name2_CCCCCC_a
 
 _Scope:_
 
-_scope goes here_
+*Project Statement:*
+The project is aimed to ensure file names conform to the MyElearning standard for upload. The
+the project shall allow for minimum changes to the final application required to achieve the required
+objectives.
+Objective:
+Development begins when the codebase is created for all files to be uploaded. All code will be
+written in Java. The team will first analyze the design patterns to be adhered to for written code.
+The design patterns used in this project shall be the Command and Factory design patterns. In
+addition, all SOLID design principles shall be strictly followed.
+The application will include accepting files to rename, accepting a CSV file for the standard to be
+adhered for file names, creating a copy of the file to be renamed from a FilestoRename folder
+and renaming the accepted files with names from the accepted CSV file according to the specified
+the naming convention then placing said files in a nested folder within FilestoRename called
+renamed files.
+After Development the code will be evaluated using a predetermined suite of test cases.
+
+*Assumptions:*
+- All files are in the format of (.pdf).
+- Renamed copy of original files to be placed in nested renamedFiles.
+
+*Boundaries/Constraints:*
+- The file name shall not exceed 255-260 characters as in accordance with the Windows API
+maximum file name length.
+- FilesToRenamed cannot exceed a cumulative 1GB to ensure efficiency.
+- Code Development shall be completed before 16th November 2021.
+- Run-time checks are needed due use of the Composite Design pattern.
+
+*Risks:*
+- Poor Productivity may arise in project members resulting in an inability to meet deadlines.
+- Members may have technical issues with devices resulting inability to collectively work on
+code.
+- Unexpected growth of required code may occur.
+- Unforeseen risks may arise resulting in delayed development.
+
 
 
 **Team Members:**
