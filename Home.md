@@ -110,6 +110,13 @@ Use Case 3: Upload feedback files
 
 ![](https://github.com/Ce-bit/FileRenamer/blob/master/wiki_stuff/Untitled_Diagram_1.jpg)
 
+The command design pattern was used to manage reading and copying files. Previously, reading CSV files and pdf files and copying correct files were all handled in the main class (FileFixer.java). 
+We opted to house the respective methods in their own classes (FileReader.java and CopyFile.java) and invoke their methods using commands. Thus, the ReadFileCommand and CopyFileCommand were created. 
+This was done to reduce the size of main() method in the FileFixer class, reduce code smells and adhere to the single-use design principle. 
+
+The Factory design pattern was used to process incorrect submission files and create a new correctly renamed copy of the submission file. A list of CorrectName objects was and used to store the correct names of each student and their submission ID. OldFile objects were used to hold the file names before corrections and match them to students then assemble the correct file name string using the data from the correct name object.
+Finally, the string name from the OldFile object was then used to assemble a new file using the CopyFileCommand.
+
 ***
 
 ## - How to run:
