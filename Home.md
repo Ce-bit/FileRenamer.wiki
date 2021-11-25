@@ -104,8 +104,11 @@ Use Case 3: Upload feedback files
 ***
 
 
-- Design: Design patterns used, Conformance to SOLID, 
-- **Class Diagram**: ![](https://imgur.com/0XFY6sB)
+- Design: Design patterns used, Conformance to SOLID
+ 
+- **Class Diagram**: 
+
+![](https://github.com/Ce-bit/FileRenamer/blob/master/wiki_stuff/Untitled_Diagram_1.jpg)
 
 ***
 
