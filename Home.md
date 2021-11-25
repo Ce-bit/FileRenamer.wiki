@@ -106,10 +106,13 @@ Use Case 3: Upload feedback files
 
 - Design: 
 - **Design patterns**: Factory and Command.
+
 ![](https://github.com/Ce-bit/FileRenamer/blob/master/wiki_stuff/FactoryDesign1.jpg)
+
 the data from CorrectFile objects is used in the correctFile() Method
 
 ![](https://github.com/Ce-bit/FileRenamer/blob/master/wiki_stuff/FactoryDesign2.jpg)
+
 here the new name is being assembled then applied using the CopyFileCommand
  
 - **Class Diagram**: 
