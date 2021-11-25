@@ -13,7 +13,7 @@ myElearning for upload. I.e. conforming to the convention - Name1 Name2_CCCCCC_a
 
 *Project Statement:*
 The project is aimed to ensure file names conform to the MyElearning standard for upload. The
-the project shall allow for minimum changes to the final application required to achieve the required
+the project shall allow for minimal changes to the final application required to achieve the required
 objectives.
 Objective:
 Development begins when the codebase is created for all files to be uploaded. All code will be
@@ -40,7 +40,7 @@ maximum file name length.
 
 *Risks:*
 - Poor Productivity may arise in project members resulting in an inability to meet deadlines.
-- Members may have technical issues with devices resulting inability to collectively work on
+- Members may have technical issues with devices resulting in inability to collectively work on
 code.
 - Unexpected growth of required code may occur.
 - Unforeseen risks may arise resulting in delayed development.
@@ -62,9 +62,12 @@ Jardel Davis
 
 ***
 
-## - **Analysis + Java Doc:**
+## - **Java Doc:**
 
  Our project API documentation can be found at the following [_javadoc_](https://ce-bit.github.io/FileRenamer/)
+
+
+## - **Analysis**
 
 - **Here are our Use Cases:**
 
@@ -76,7 +79,7 @@ Jardel Davis
 
     Major: Reading the CSV file
     
-    Basic Flow: Lecturer manually creates a csv file containing the names and IDs of all students in the class. He places the csv file, along with existing student submission files, into the FileRenamer package. He then runs the app and the full names of students that did not submit an assignment are written to             MissingList.txt. The number of missing files is also printed to the screen.
+    Basic Flow: The lecturer manually creates a CSV file containing the names and IDs of all students in the class. He places the CSV file, along with existing student submission files, into the FileRenamer package. He then runs the app and the full names of students that did not submit an assignment are written to             MissingList.txt. The number of missing files is also printed on the screen.
 
 Use Case 2: Flag Invalid File Names
 
@@ -86,7 +89,7 @@ Use Case 2: Flag Invalid File Names
 
     Major Operations: Search CSV file for ID patterns and compare to submissions
     
-    Basic Flow: Lecturer manually places student submission files and csv file into the FileRenamer package, and then runs the app. Any submission file that did not include a valid ID number surrounded by underscores in printed to the screen.
+    Basic Flow: The lecturer manually places student submission files and CSV files into the FileRenamer package, and then runs the app. Any submission file that did not include a valid ID number surrounded by underscores is printed to the screen.
 
 Use Case 3: Upload feedback files
 
@@ -96,7 +99,7 @@ Use Case 3: Upload feedback files
     
     Major Operations: File renaming
     
-    Basic Flow: Lecturer downloads submission files from myeLearning and adds feedback documentation. They then place the feedback pdf files into the FileRenamer package, along with a csv file containing the names and IDs of all students in the class. He then runs the app which renames the files according to a convention compatible with the myeLearning upload system.`
+    Basic Flow: The lecturer downloads submission files from myeLearning and adds feedback documentation. They then place the feedback pdf files into the FileRenamer package, along with a CSV file containing the names and IDs of all students in the class. He then runs the app which renames the files according to a convention compatible with the myeLearning upload system.`
 
 ***
 
