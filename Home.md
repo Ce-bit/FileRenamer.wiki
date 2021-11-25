@@ -103,8 +103,6 @@ Use Case 3: Upload feedback files
 
 ***
 
-
-- Design: 
 - **Design patterns**: Factory and Command.
 
 ![](https://github.com/Ce-bit/FileRenamer/blob/master/wiki_stuff/FactoryDesign1.jpg)
