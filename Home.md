@@ -104,7 +104,8 @@ Use Case 3: Upload feedback files
 ***
 
 
-- Design: Design patterns used, Conformance to SOLID
+- Design: 
+- **Design patterns**: Factory and Command.
  
 - **Class Diagram**: 
 
