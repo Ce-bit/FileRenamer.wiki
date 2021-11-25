@@ -62,7 +62,7 @@ Jardel Davis
 
 ***
 
-**Analysis:**
+## - **Analysis + Java Doc:**
 
  Our project API documentation can be found at the following [_javadoc_](https://ce-bit.github.io/FileRenamer/)
 
